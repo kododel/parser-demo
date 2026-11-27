@@ -21,18 +21,31 @@
     line-height: 1.55;
   }
   .wrap { width: min(1080px, calc(100% - 40px)); margin: 0 auto; }
-  .topbar { background: var(--blue); color: #fff; }
-  .topbar .wrap {
-    display: flex; flex-wrap: wrap; gap: 10px 20px;
-    align-items: center; justify-content: space-between;
-    padding: 12px 0; font-size: 14px;
+
+  .hero-link {
+    display: block;
+    background: var(--blue);
+    color: #fff;
+    text-decoration: none;
   }
-  .topbar b { letter-spacing: .04em; }
-  .topbar a {
-    color: #fff; font-weight: 700; text-decoration: none;
-    border-bottom: 2px solid rgba(255,255,255,.55);
+  .hero-link .wrap { padding: 26px 0 28px; }
+  .hero-kicker {
+    display: block;
+    font-size: 12px;
+    letter-spacing: .1em;
+    opacity: .85;
+    font-weight: 700;
   }
-  header { padding: 48px 0 28px; }
+  .hero-title {
+    display: block;
+    font-size: 32px;
+    font-weight: 700;
+    line-height: 1.15;
+    margin: 6px 0 2px;
+  }
+  .hero-url { display: block; font-size: 16px; opacity: .92; }
+
+  header { padding: 44px 0 28px; }
   .eyebrow {
     margin: 0 0 8px;
     font-size: 12px;
@@ -43,17 +56,7 @@
   h1 { margin: 0 0 12px; font-size: 40px; line-height: 1.15; }
   .lead { margin: 0 0 10px; font-size: 18px; color: var(--muted); max-width: 760px; }
   .meta { margin: 0; font-size: 14px; color: var(--muted); }
-  .cta {
-    display: inline-block;
-    margin-top: 18px;
-    background: var(--blue);
-    color: #fff;
-    padding: 13px 20px;
-    border-radius: 10px;
-    font-weight: 700;
-    text-decoration: none;
-  }
-  .cta span { opacity: .8; font-weight: 400; }
+
   main { padding: 8px 0 48px; }
   figure {
     margin: 28px 0 0;
@@ -81,12 +84,13 @@
 </head>
 <body>
 
-<div class="topbar">
+<a class="hero-link" href="https://github.com/kododel/parser-monitoring">
   <div class="wrap">
-    <b>ПРИМЕР ИЗ ПОРТФОЛИО</b>
-    <a href="https://github.com/kododel/parser-monitoring">Код и тесты на GitHub →</a>
+    <span class="hero-kicker">ПРИМЕР ИЗ ПОРТФОЛИО</span>
+    <span class="hero-title">Код и тесты на GitHub →</span>
+    <span class="hero-url">github.com/kododel/parser-monitoring</span>
   </div>
-</div>
+</a>
 
 <header>
   <div class="wrap">
@@ -94,7 +98,6 @@
     <h1>Мониторинг цен</h1>
     <p class="lead">Так выглядит результат: таблица товаров, изменения цен и график динамики. Данные собраны демо-прогоном парсера, без ручной правки.</p>
     <p class="meta">10 товаров · 20 замеров · 7 изменений</p>
-    <a class="cta" href="https://github.com/kododel/parser-monitoring">Открыть код <span>github.com/kododel/parser-monitoring</span></a>
   </div>
 </header>
 
