@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Мониторинг цен: демо</title>
+<style>
+  :root {
+    --ink: #111827;
+    --muted: #6b7280;
+    --line: #e5e7eb;
+    --blue: #2563eb;
+    --soft: #f3f6fb;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: Ubuntu, "Segoe UI", Roboto, Arial, sans-serif;
+    color: var(--ink);
+    background: #fff;
+    line-height: 1.55;
+  }
+  .wrap { width: min(1080px, calc(100% - 40px)); margin: 0 auto; }
+  header { border-top: 8px solid var(--blue); padding: 56px 0 32px; }
+  .eyebrow {
+    margin: 0 0 8px;
+    font-size: 12px;
+    letter-spacing: .08em;
+    color: var(--blue);
+    font-weight: 700;
+  }
+  h1 { margin: 0 0 12px; font-size: 40px; line-height: 1.15; }
+  .lead { margin: 0 0 10px; font-size: 18px; color: var(--muted); max-width: 720px; }
+  .meta { margin: 0; font-size: 14px; color: var(--muted); }
+  main { padding: 8px 0 48px; }
+  figure {
+    margin: 28px 0 0;
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    overflow: hidden;
+    background: #fff;
+  }
+  figure img { display: block; width: 100%; height: auto; }
+  figcaption {
+    padding: 12px 16px;
+    font-size: 14px;
+    color: var(--muted);
+    border-top: 1px solid var(--line);
+    background: var(--soft);
+  }
+  footer {
+    border-top: 1px solid var(--line);
+    padding: 24px 0 40px;
+    font-size: 14px;
+    color: var(--muted);
+  }
+  a { color: var(--blue); }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <p class="eyebrow">ДЕМО ПАРСЕРА</p>
+    <h1>Мониторинг цен</h1>
+    <p class="lead">Так выглядит результат: таблица товаров, изменения цен и график динамики. Данные собраны демо-прогоном парсера, без ручной правки.</p>
+    <p class="meta">10 товаров · 20 замеров · 7 изменений</p>
+  </div>
+</header>
+
+<main class="wrap">
+  <figure>
+    <img src="img/01-products.png" alt="Таблица товаров с ценами">
+    <figcaption>Лист «Товары»: позиции, цены, наличие и время последнего замера.</figcaption>
+  </figure>
+  <figure>
+    <img src="img/02-changes.png" alt="Таблица изменений цен">
+    <figcaption>Лист «Изменения»: было, стало, разница и процент по каждому товару.</figcaption>
+  </figure>
+  <figure>
+    <img src="img/03-chart.png" alt="График динамики цен">
+    <figcaption>Лист «Динамика»: как менялась цена между замерами.</figcaption>
+  </figure>
+</main>
+
+<footer>
+  <div class="wrap">
+    Код и тесты: <a href="https://github.com/kododel/parser-monitoring">github.com/kododel/parser-monitoring</a>
+  </div>
+</footer>
+</body>
+</html>
