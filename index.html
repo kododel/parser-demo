@@ -21,7 +21,18 @@
     line-height: 1.55;
   }
   .wrap { width: min(1080px, calc(100% - 40px)); margin: 0 auto; }
-  header { border-top: 8px solid var(--blue); padding: 56px 0 32px; }
+  .topbar { background: var(--blue); color: #fff; }
+  .topbar .wrap {
+    display: flex; flex-wrap: wrap; gap: 10px 20px;
+    align-items: center; justify-content: space-between;
+    padding: 12px 0; font-size: 14px;
+  }
+  .topbar b { letter-spacing: .04em; }
+  .topbar a {
+    color: #fff; font-weight: 700; text-decoration: none;
+    border-bottom: 2px solid rgba(255,255,255,.55);
+  }
+  header { padding: 48px 0 28px; }
   .eyebrow {
     margin: 0 0 8px;
     font-size: 12px;
@@ -30,8 +41,19 @@
     font-weight: 700;
   }
   h1 { margin: 0 0 12px; font-size: 40px; line-height: 1.15; }
-  .lead { margin: 0 0 10px; font-size: 18px; color: var(--muted); max-width: 720px; }
+  .lead { margin: 0 0 10px; font-size: 18px; color: var(--muted); max-width: 760px; }
   .meta { margin: 0; font-size: 14px; color: var(--muted); }
+  .cta {
+    display: inline-block;
+    margin-top: 18px;
+    background: var(--blue);
+    color: #fff;
+    padding: 13px 20px;
+    border-radius: 10px;
+    font-weight: 700;
+    text-decoration: none;
+  }
+  .cta span { opacity: .8; font-weight: 400; }
   main { padding: 8px 0 48px; }
   figure {
     margin: 28px 0 0;
@@ -58,12 +80,21 @@
 </style>
 </head>
 <body>
+
+<div class="topbar">
+  <div class="wrap">
+    <b>ПРИМЕР ИЗ ПОРТФОЛИО</b>
+    <a href="https://github.com/kododel/parser-monitoring">Код и тесты на GitHub →</a>
+  </div>
+</div>
+
 <header>
   <div class="wrap">
     <p class="eyebrow">ДЕМО ПАРСЕРА</p>
     <h1>Мониторинг цен</h1>
     <p class="lead">Так выглядит результат: таблица товаров, изменения цен и график динамики. Данные собраны демо-прогоном парсера, без ручной правки.</p>
     <p class="meta">10 товаров · 20 замеров · 7 изменений</p>
+    <a class="cta" href="https://github.com/kododel/parser-monitoring">Открыть код <span>github.com/kododel/parser-monitoring</span></a>
   </div>
 </header>
 
